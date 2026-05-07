@@ -1,6 +1,6 @@
 {
   "name": "istanbul-lib-processinfo",
-  "version": "3.0.0",
+  "version": "3.0.0-lineaje-01",
   "description": "A utility for managing the `processinfo` folder that NYC uses.",
   "main": "index.js",
   "scripts": {
@@ -9,9 +9,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/istanbuljs/istanbul-lib-processinfo.git"
+    "url": "https://github.com/lineaje-labs-gos/istanbuljs-istanbul-lib-processinfo"
   },
   "license": "ISC",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "dependencies": {
     "archy": "^1.0.0",
     "cross-spawn": "^7.0.3",
